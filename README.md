@@ -1,5 +1,5 @@
 # Urdu Handwritten OCR Project
-#Overview
+#Overview:
 This project focuses on building an Optical Character Recognition (OCR) system for recognizing Urdu handwritten characters. The goal is to convert handwritten Urdu text images into digital text using machine learning and computer vision techniques.
 
 #Week 1 Progress — Dataset Preparation
