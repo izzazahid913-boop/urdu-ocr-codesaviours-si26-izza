@@ -42,3 +42,13 @@ Urdu-OCR-Project
 - Train OCR recognition model
 - Evaluate model performance
 - Convert handwritten Urdu characters into digital text
+
+Week 2: Image Preprocessing & OCR Analysis
+
+In Week 2, image preprocessing was performed on the collected Urdu OCR dataset. The images were processed using OpenCV techniques including grayscale conversion, resizing, and noise reduction to improve image quality and prepare the data for OCR model training.
+
+Tesseract OCR was tested on sample Urdu images to analyze its performance. The results showed that traditional OCR methods face difficulties in recognizing Urdu text due to connected characters, complex letter shapes, and script variations.
+
+Why We Need a Better Model
+
+Tesseract fails on Urdu because Urdu is a complex script with connected characters, different letter shapes, and context-dependent writing styles. Traditional OCR engines often struggle with Urdu because they are mainly optimized for Latin-based languages. Urdu characters change their appearance depending on their position in a word, making recognition difficult. A specialized deep learning based OCR model trained on Urdu handwritten and printed data can provide better accuracy.
