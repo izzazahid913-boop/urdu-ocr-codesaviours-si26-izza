@@ -43,7 +43,7 @@ Urdu-OCR-Project
 - Evaluate model performance
 - Convert handwritten Urdu characters into digital text
 
-Week 2: Image Preprocessing & OCR Analysis
+#Week 2: Image Preprocessing & OCR Analysis
 
 In Week 2, image preprocessing was performed on the collected Urdu OCR dataset. The images were processed using OpenCV techniques including grayscale conversion, resizing, and noise reduction to improve image quality and prepare the data for OCR model training.
 
@@ -52,3 +52,24 @@ Tesseract OCR was tested on sample Urdu images to analyze its performance. The r
 Why We Need a Better Model
 
 Tesseract fails on Urdu because Urdu is a complex script with connected characters, different letter shapes, and context-dependent writing styles. Traditional OCR engines often struggle with Urdu because they are mainly optimized for Latin-based languages. Urdu characters change their appearance depending on their position in a word, making recognition difficult. A specialized deep learning based OCR model trained on Urdu handwritten and printed data can provide better accuracy.
+
+# Week 3 - PyTorch Dataset for Urdu OCR
+
+# Tasks Completed
+- Extracted Urdu OCR image dataset
+- Loaded labels.csv using Pandas
+- Created custom PyTorch Dataset class
+- Loaded Microsoft TrOCR Processor
+- Tested dataset successfully
+- Split dataset into Training and Testing sets
+
+# Dataset Information
+- Total Images: 169
+- Labels: 169
+
+# Technologies Used
+- Python
+- PyTorch
+- Transformers (TrOCR)
+- Pandas
+- Pillow
