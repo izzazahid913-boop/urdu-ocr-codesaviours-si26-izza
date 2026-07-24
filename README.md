@@ -73,3 +73,33 @@ Tesseract fails on Urdu because Urdu is a complex script with connected characte
 - Transformers (TrOCR)
 - Pandas
 - Pillow
+
+  
+# Week 4 – Fine-Tuning TrOCR on Urdu Dataset
+
+## Objective
+The objective of this week's task was to fine-tune Microsoft's TrOCR model on an Urdu OCR dataset, evaluate its performance, and save the trained model.
+
+## Tasks Performed
+- Loaded the pretrained TrOCR model.
+- Prepared the Urdu OCR dataset.
+- Created training and testing datasets.
+- Fine-tuned the model for 3 epochs.
+- Evaluated the trained model.
+- Saved the trained model to Google Drive.
+
+## Results
+- Training Loss:
+  - Epoch 1: 2.9374
+  - Epoch 2: 1.1450
+  - Epoch 3: 0.7645
+
+- Final Accuracy:
+  - 29.41%
+
+## Tools Used
+- Python
+- Google Colab
+- PyTorch
+- Hugging Face Transformers
+- TrOCR
