@@ -96,8 +96,47 @@ The objective of this week's task was to fine-tune Microsoft's TrOCR model on an
 
 - Final Accuracy:
   - 29.41%
+ 
+  # Week 5 – Gradio Interface & Deployment
 
-## Tools Used
+#Objective
+
+The objective of this week's task was to build a Gradio-based web application for the trained Urdu OCR model, prepare the project for deployment, and update the GitHub repository with a professional README.
+
+---
+
+#Tasks Performed
+
+- Installed the required libraries (Gradio, Transformers, PyTorch, and Pillow).
+- Loaded the fine-tuned TrOCR model from Google Drive.
+- Created an OCR prediction function for extracting Urdu text from uploaded images.
+- Built a Gradio web interface with image upload and text output.
+- Successfully tested the application in Google Colab using a public Gradio link.
+- Created deployment files (`app.py` and `requirements.txt`) for Hugging Face Spaces.
+- Updated the GitHub repository with a complete project README.
+
+---
+
+#Results
+
+- Successfully built and tested the Urdu OCR Gradio application in Google Colab.
+- The application accepts an Urdu image as input and predicts the extracted Urdu text.
+- Deployment files were prepared according to the internship instructions.
+- The project documentation was completed with all required sections.
+
+---
+
+#Skills Learned
+
+- Gradio Interface Development
+- Model Deployment Preparation
+- AI Application Development
+- GitHub Documentation
+- Project Presentation
+
+---
+
+#Tools Used
 - Python
 - Google Colab
 - PyTorch
