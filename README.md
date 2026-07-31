@@ -97,48 +97,24 @@ The objective of this week's task was to fine-tune Microsoft's TrOCR model on an
 - Final Accuracy:
   - 29.41%
  
-  # Week 5 – Gradio Interface & Deployment
+# Week 5 – Urdu OCR Web Application
 
-#Objective
+## Objective
+The objective of Week 5 was to deploy the Urdu OCR project as a web application using Streamlit.
 
-The objective of this week's task was to build a Gradio-based web application for the trained Urdu OCR model, prepare the project for deployment, and update the GitHub repository with a professional README.
+## Tasks Performed
+- Created a Streamlit web application.
+- Designed a simple user interface for image upload.
+- Added image preview functionality.
+- Integrated the application with the GitHub repository.
+- Successfully deployed the application on Streamlit Cloud.
+- Generated a public web application link.
 
----
+## Result
+The Streamlit application was successfully deployed and is accessible through a public URL. Users can upload Urdu text images through the interface. The OCR model deployment is prepared and the web interface is working successfully.
 
-#Tasks Performed
-
-- Installed the required libraries (Gradio, Transformers, PyTorch, and Pillow).
-- Loaded the fine-tuned TrOCR model from Google Drive.
-- Created an OCR prediction function for extracting Urdu text from uploaded images.
-- Built a Gradio web interface with image upload and text output.
-- Successfully tested the application in Google Colab using a public Gradio link.
-- Created deployment files (`app.py` and `requirements.txt`) for Hugging Face Spaces.
-- Updated the GitHub repository with a complete project README.
-
----
-
-#Results
-
-- Successfully built and tested the Urdu OCR Gradio application in Google Colab.
-- The application accepts an Urdu image as input and predicts the extracted Urdu text.
-- Deployment files were prepared according to the internship instructions.
-- The project documentation was completed with all required sections.
-
----
-
-#Skills Learned
-
-- Gradio Interface Development
-- Model Deployment Preparation
-- AI Application Development
-- GitHub Documentation
-- Project Presentation
-
----
-
-#Tools Used
+## Tools Used
 - Python
-- Google Colab
-- PyTorch
-- Hugging Face Transformers
-- TrOCR
+- Streamlit
+- GitHub
+- Streamlit Community Cloud
