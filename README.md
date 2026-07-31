@@ -2,25 +2,25 @@
 #Overview:
 This project focuses on building an Optical Character Recognition (OCR) system for recognizing Urdu handwritten characters. The goal is to convert handwritten Urdu text images into digital text using machine learning and computer vision techniques.
 
-#Week 1 Progress — Dataset Preparation
+## Week 1 Progress — Dataset Preparation
 
 During Week 1, the project setup and dataset preparation tasks were completed.
 
-#Completed Tasks:
+## Completed Tasks:
 - Studied the concept of Optical Character Recognition (OCR)
 - Researched challenges in Urdu OCR compared to English OCR
 - Collected Urdu handwritten character images
 - Prepared a dataset of 169 Urdu character images
 - Created labels.csv file containing image names and corresponding character labels
 
-#Dataset Details
+## Dataset Details
 
 - Total Images: 169
 - Image Format: JPG
 - Dataset Type: Urdu handwritten characters
 - Labels File: labels.csv
 
-#Project Structure
+## Project Structure
 Urdu-OCR-Project
 │
 ├── Week1_Urdu_OCR.ipynb
@@ -28,7 +28,7 @@ Urdu-OCR-Project
 └── data
 └── images
 
-#Technologies Used
+## Technologies Used
 
 - Python
 - Google Colab
@@ -36,20 +36,20 @@ Urdu-OCR-Project
 - Computer Vision
 - OCR Concepts
 
-#Future Work
+## uture Work
 
 - Preprocess Urdu handwritten images
 - Train OCR recognition model
 - Evaluate model performance
 - Convert handwritten Urdu characters into digital text
 
-#Week 2: Image Preprocessing & OCR Analysis
+## Week 2: Image Preprocessing & OCR Analysis
 
 In Week 2, image preprocessing was performed on the collected Urdu OCR dataset. The images were processed using OpenCV techniques including grayscale conversion, resizing, and noise reduction to improve image quality and prepare the data for OCR model training.
 
 Tesseract OCR was tested on sample Urdu images to analyze its performance. The results showed that traditional OCR methods face difficulties in recognizing Urdu text due to connected characters, complex letter shapes, and script variations.
 
-Why We Need a Better Model
+## Why We Need a Better Model
 
 Tesseract fails on Urdu because Urdu is a complex script with connected characters, different letter shapes, and context-dependent writing styles. Traditional OCR engines often struggle with Urdu because they are mainly optimized for Latin-based languages. Urdu characters change their appearance depending on their position in a word, making recognition difficult. A specialized deep learning based OCR model trained on Urdu handwritten and printed data can provide better accuracy.
 
