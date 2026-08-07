@@ -13,8 +13,7 @@ st.write("Upload an Urdu image to extract text.")
 @st.cache_resource
 def load_model():
     processor = TrOCRProcessor.from_pretrained(
-        "microsoft/trocr-base-printed",
-        use_fast=False
+        "microsoft/trocr-base-printed"
     )
     model = VisionEncoderDecoderModel.from_pretrained(
         "microsoft/trocr-base-printed"
@@ -26,17 +25,12 @@ uploaded_file = st.file_uploader(
     type=["jpg", "jpeg", "png"]
 )
 
-if uploaded_file is not None:
+if uploaded_file:
     image = Image.open(uploaded_file).convert("RGB")
-
-    st.image(
-        image,
-        caption="Uploaded Image",
-        use_container_width=True
-    )
+    st.image(image, caption="Uploaded Image", use_container_width=True)
 
     if st.button("Extract Text"):
-        with st.spinner("Processing image..."):
+        with st.spinner("Processing..."):
             processor, model = load_model()
 
             pixel_values = processor(
@@ -46,11 +40,11 @@ if uploaded_file is not None:
 
             generated_ids = model.generate(pixel_values)
 
-            extracted_text = processor.batch_decode(
+            text = processor.batch_decode(
                 generated_ids,
                 skip_special_tokens=True
             )[0]
 
-            st.success("OCR completed successfully!")
+            st.success("OCR completed!")
             st.subheader("Extracted Text")
-            st.write(extracted_text)
+            st.write(text)
