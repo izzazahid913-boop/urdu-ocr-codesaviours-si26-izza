@@ -14,14 +14,16 @@ st.write("Upload an Urdu image to extract text.")
 @st.cache_resource
 def load_model():
     processor = TrOCRProcessor.from_pretrained(
-    "microsoft/trocr-base-printed",
-    use_fast=False
-)
+        "microsoft/trocr-base-printed",
+        use_fast=False
     )
+
     model = VisionEncoderDecoderModel.from_pretrained(
         "microsoft/trocr-base-printed"
     )
+
     return processor, model
+
 
 uploaded_file = st.file_uploader(
     "Choose an image",
