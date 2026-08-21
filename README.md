@@ -8,7 +8,7 @@ Urdu documents are often available as scanned images, which makes their text dif
 
 ## Live Demo
 
-Hugging Face Space: **[Paste Your Hugging Face Space URL Here]**
+Hugging Face Space:(https://www.loom.com/share/9a4ae9159f62486e867e20a5225b4d06)
 
 ## How It Works
 
